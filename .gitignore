@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Local browser/test artifacts
+.edge-profile/
+.edge-shot/
+screenshots/
+docs/_pptx_build/
+
+# Dependency/package manager noise
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
